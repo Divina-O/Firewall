@@ -1,0 +1,63 @@
+{
+  "logging": {
+    "enabled": true,
+    "log_file": "pulsewall.log",
+    "max_size_mb": 100
+  },
+  "threat_detection": {
+    "enabled": true,
+    "auto_block_threshold": 75
+  },
+  "ml_anomaly_detection": {
+    "enabled": false,
+    "auto_block": false
+  },
+  "geoip_blocking": {
+    "enabled": false,
+    "blocked_countries": []
+  },
+  "dns_filtering": {
+    "enabled": true
+  },
+  "rate_limit": {
+    "enabled": true,
+    "max_per_minute": 500,
+    "burst": 80
+  },
+  "bandwidth": {
+    "enabled": true
+  },
+  "reputation": {
+    "enabled": true,
+    "block_threshold": 20
+  },
+  "integrity_check": {
+    "enabled": true
+  },
+  "dpi": {
+    "enabled": true
+  },
+  "correlation": {
+    "enabled": true
+  },
+  "alerts": {
+    "enabled": true,
+    "webhook_url": null
+  },
+  "api": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "token": "IXFy_kceeF5tB49K_ebSjoVVMsbe6jTMqAob5VMaSgY",
+    "require_auth": true
+  },
+  "websocket": {
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "virustotal": {
+    "enabled": true,
+    "api_key": "a5e36efb6319e8f0729f00dc982fa28b72dafbcc96daca534c90831d6b7420cc",
+    "auto_block_threshold": 3,
+    "scan_all_connections": true
+  }
+}

@@ -1,0 +1,9 @@
+chrome.exe
+brave.exe
+firefox.exe
+msedge.exe
+explorer.exe
+System
+svchost.exe
+python.exe
+pythonw.exe

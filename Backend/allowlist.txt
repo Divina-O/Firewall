@@ -1,0 +1,11 @@
+chrome.exe
+firefox.exe
+msedge.exe
+explorer.exe
+System
+brave.exe
+svchost.exe
+python.exe
+pythonw.exe
+
+& "C:/Users/DIVINA DILEEP/AppData/Local/Programs/Python/Python314/python.exe" "c:/Users/DIVINA DILEEP/Downloads/sem 10/Firewall_project/Backend/main.py

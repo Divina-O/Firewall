@@ -1,0 +1,2 @@
+# DNS Blocklist - Add malicious domains here
+# Example: malware.example.com
